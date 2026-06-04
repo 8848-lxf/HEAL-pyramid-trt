@@ -1,0 +1,392 @@
+{
+  "onnx": "original_heal_dynamic_plugin.onnx",
+  "checker_error": null,
+  "checker_note": "Direct checker rejected default-domain TensorRT plugin nodes; relaxed custom-domain checker passed. Direct error: ValidationError('No Op registered for Inverse3x3TRT with domain_version of 17\\n\\n==> Context: Bad node spec for node. Name: /encoder_m2/Inverse3x3TRT OpType: Inverse3x3TRT')",
+  "num_nodes": 923,
+  "op_counts": {
+    "ai.onnx::Add": 32,
+    "ai.onnx::BEVPoolDynamicTRT": 1,
+    "ai.onnx::BEVWarpDynamicTRT": 6,
+    "ai.onnx::BatchNormalization": 3,
+    "ai.onnx::Cast": 17,
+    "ai.onnx::Concat": 30,
+    "ai.onnx::Constant": 254,
+    "ai.onnx::ConstantOfShape": 20,
+    "ai.onnx::Conv": 151,
+    "ai.onnx::ConvTranspose": 3,
+    "ai.onnx::Div": 4,
+    "ai.onnx::Equal": 4,
+    "ai.onnx::Gather": 22,
+    "ai.onnx::GlobalAveragePool": 16,
+    "ai.onnx::If": 1,
+    "ai.onnx::Inverse3x3TRT": 2,
+    "ai.onnx::MatMul": 3,
+    "ai.onnx::Mul": 73,
+    "ai.onnx::Pad": 17,
+    "ai.onnx::ReduceSum": 3,
+    "ai.onnx::Relu": 63,
+    "ai.onnx::Reshape": 40,
+    "ai.onnx::Resize": 2,
+    "ai.onnx::SE3InverseTRT": 2,
+    "ai.onnx::Shape": 13,
+    "ai.onnx::Sigmoid": 67,
+    "ai.onnx::Slice": 22,
+    "ai.onnx::Softmax": 4,
+    "ai.onnx::Sub": 1,
+    "ai.onnx::Transpose": 18,
+    "ai.onnx::Unsqueeze": 26,
+    "ai.onnx::Where": 3
+  },
+  "domains": {
+    "ai.onnx": {
+      "Constant": 254,
+      "Shape": 13,
+      "Gather": 22,
+      "Unsqueeze": 26,
+      "Concat": 30,
+      "Reshape": 40,
+      "Sub": 1,
+      "Inverse3x3TRT": 2,
+      "MatMul": 3,
+      "Slice": 22,
+      "Mul": 73,
+      "Equal": 4,
+      "If": 1,
+      "Add": 32,
+      "ConstantOfShape": 20,
+      "Transpose": 18,
+      "Cast": 17,
+      "Pad": 17,
+      "Conv": 151,
+      "Sigmoid": 67,
+      "GlobalAveragePool": 16,
+      "Resize": 2,
+      "Relu": 63,
+      "Softmax": 4,
+      "BEVPoolDynamicTRT": 1,
+      "SE3InverseTRT": 2,
+      "Div": 4,
+      "BEVWarpDynamicTRT": 6,
+      "Where": 3,
+      "ReduceSum": 3,
+      "ConvTranspose": 3,
+      "BatchNormalization": 3
+    }
+  },
+  "shapes": {
+    "imgs": [
+      "num_agents",
+      1,
+      3,
+      288,
+      512
+    ],
+    "rots": [
+      "num_agents",
+      1,
+      3,
+      3
+    ],
+    "trans": [
+      "num_agents",
+      1,
+      3
+    ],
+    "intrins": [
+      "num_agents",
+      1,
+      3,
+      3
+    ],
+    "post_rots": [
+      "num_agents",
+      1,
+      3,
+      3
+    ],
+    "post_trans": [
+      "num_agents",
+      1,
+      3
+    ],
+    "pairwise_t_matrix": [
+      1,
+      "num_agents",
+      "num_agents",
+      4,
+      4
+    ],
+    "cls_preds": [
+      "Convcls_preds_dim_0",
+      "Convcls_preds_dim_1",
+      "Convcls_preds_dim_2",
+      "Convcls_preds_dim_3"
+    ],
+    "reg_preds": [
+      "Convreg_preds_dim_0",
+      "Convreg_preds_dim_1",
+      "Convreg_preds_dim_2",
+      "Convreg_preds_dim_3"
+    ],
+    "dir_preds": [
+      "Convdir_preds_dim_0",
+      "Convdir_preds_dim_1",
+      "Convdir_preds_dim_2",
+      "Convdir_preds_dim_3"
+    ],
+    "occ_single_0": [
+      "num_agents",
+      "Convocc_single_0_dim_1",
+      "Convocc_single_0_dim_2",
+      "Convocc_single_0_dim_3"
+    ],
+    "occ_single_1": [
+      "num_agents",
+      "Convocc_single_1_dim_1",
+      "Convocc_single_1_dim_2",
+      "Convocc_single_1_dim_3"
+    ],
+    "occ_single_2": [
+      "num_agents",
+      "Convocc_single_2_dim_1",
+      "Convocc_single_2_dim_2",
+      "Convocc_single_2_dim_3"
+    ]
+  },
+  "custom_nodes": [
+    {
+      "name": "/encoder_m2/Inverse3x3TRT",
+      "domain": "",
+      "op_type": "Inverse3x3TRT",
+      "inputs": [
+        "post_rots"
+      ],
+      "outputs": [
+        "/encoder_m2/Inverse3x3TRT_output_0"
+      ],
+      "attrs": {
+        "debug": 0,
+        "eps": 9.99999993922529e-09,
+        "plugin_namespace": "",
+        "plugin_version": "2"
+      }
+    },
+    {
+      "name": "/encoder_m2/Inverse3x3TRT_1",
+      "domain": "",
+      "op_type": "Inverse3x3TRT",
+      "inputs": [
+        "intrins"
+      ],
+      "outputs": [
+        "/encoder_m2/Inverse3x3TRT_1_output_0"
+      ],
+      "attrs": {
+        "debug": 0,
+        "eps": 9.99999993922529e-09,
+        "plugin_namespace": "",
+        "plugin_version": "2"
+      }
+    },
+    {
+      "name": "/encoder_m2/BEVPoolDynamicTRT",
+      "domain": "",
+      "op_type": "BEVPoolDynamicTRT",
+      "inputs": [
+        "/encoder_m2/Transpose_output_0",
+        "/encoder_m2/Add_output_0"
+      ],
+      "outputs": [
+        "/encoder_m2/BEVPoolDynamicTRT_output_0"
+      ],
+      "attrs": {
+        "bx_x": -102.19999694824219,
+        "bx_y": -51.0,
+        "bx_z": 0.0,
+        "dx_x": 0.4000000059604645,
+        "dx_y": 0.4000000059604645,
+        "dx_z": 20.0,
+        "has_agent_mask": 0,
+        "nx_x": 512,
+        "nx_y": 256,
+        "nx_z": 1,
+        "plugin_namespace": "",
+        "plugin_version": "2"
+      }
+    },
+    {
+      "name": "/SE3InverseTRT",
+      "domain": "",
+      "op_type": "SE3InverseTRT",
+      "inputs": [
+        "pairwise_t_matrix"
+      ],
+      "outputs": [
+        "/SE3InverseTRT_output_0"
+      ],
+      "attrs": {
+        "debug": 0,
+        "plugin_namespace": "",
+        "plugin_version": "2"
+      }
+    },
+    {
+      "name": "/SE3InverseTRT_1",
+      "domain": "",
+      "op_type": "SE3InverseTRT",
+      "inputs": [
+        "/SE3InverseTRT_output_0"
+      ],
+      "outputs": [
+        "/SE3InverseTRT_1_output_0"
+      ],
+      "attrs": {
+        "debug": 0,
+        "plugin_namespace": "",
+        "plugin_version": "2"
+      }
+    },
+    {
+      "name": "/BEVWarpDynamicTRT",
+      "domain": "",
+      "op_type": "BEVWarpDynamicTRT",
+      "inputs": [
+        "/layer0/layer0.2/relu_2/Relu_output_0",
+        "/Gather_11_output_0"
+      ],
+      "outputs": [
+        "/BEVWarpDynamicTRT_output_0"
+      ],
+      "attrs": {
+        "align_corners": 0,
+        "has_agent_mask": 0,
+        "height": 128,
+        "mode": "bilinear",
+        "padding_mode": "zeros",
+        "plugin_namespace": "",
+        "plugin_version": "2",
+        "width": 256
+      }
+    },
+    {
+      "name": "/BEVWarpDynamicTRT_1",
+      "domain": "",
+      "op_type": "BEVWarpDynamicTRT",
+      "inputs": [
+        "/Add_output_0",
+        "/Gather_11_output_0"
+      ],
+      "outputs": [
+        "/BEVWarpDynamicTRT_1_output_0"
+      ],
+      "attrs": {
+        "align_corners": 0,
+        "has_agent_mask": 0,
+        "height": 128,
+        "mode": "bilinear",
+        "padding_mode": "zeros",
+        "plugin_namespace": "",
+        "plugin_version": "2",
+        "width": 256
+      }
+    },
+    {
+      "name": "/BEVWarpDynamicTRT_2",
+      "domain": "",
+      "op_type": "BEVWarpDynamicTRT",
+      "inputs": [
+        "/layer1/layer1.4/relu_2/Relu_output_0",
+        "/Gather_11_output_0"
+      ],
+      "outputs": [
+        "/BEVWarpDynamicTRT_2_output_0"
+      ],
+      "attrs": {
+        "align_corners": 0,
+        "has_agent_mask": 0,
+        "height": 64,
+        "mode": "bilinear",
+        "padding_mode": "zeros",
+        "plugin_namespace": "",
+        "plugin_version": "2",
+        "width": 128
+      }
+    },
+    {
+      "name": "/BEVWarpDynamicTRT_3",
+      "domain": "",
+      "op_type": "BEVWarpDynamicTRT",
+      "inputs": [
+        "/Add_1_output_0",
+        "/Gather_11_output_0"
+      ],
+      "outputs": [
+        "/BEVWarpDynamicTRT_3_output_0"
+      ],
+      "attrs": {
+        "align_corners": 0,
+        "has_agent_mask": 0,
+        "height": 64,
+        "mode": "bilinear",
+        "padding_mode": "zeros",
+        "plugin_namespace": "",
+        "plugin_version": "2",
+        "width": 128
+      }
+    },
+    {
+      "name": "/BEVWarpDynamicTRT_4",
+      "domain": "",
+      "op_type": "BEVWarpDynamicTRT",
+      "inputs": [
+        "/layer2/layer2.7/relu_2/Relu_output_0",
+        "/Gather_11_output_0"
+      ],
+      "outputs": [
+        "/BEVWarpDynamicTRT_4_output_0"
+      ],
+      "attrs": {
+        "align_corners": 0,
+        "has_agent_mask": 0,
+        "height": 32,
+        "mode": "bilinear",
+        "padding_mode": "zeros",
+        "plugin_namespace": "",
+        "plugin_version": "2",
+        "width": 64
+      }
+    },
+    {
+      "name": "/BEVWarpDynamicTRT_5",
+      "domain": "",
+      "op_type": "BEVWarpDynamicTRT",
+      "inputs": [
+        "/Add_2_output_0",
+        "/Gather_11_output_0"
+      ],
+      "outputs": [
+        "/BEVWarpDynamicTRT_5_output_0"
+      ],
+      "attrs": {
+        "align_corners": 0,
+        "has_agent_mask": 0,
+        "height": 32,
+        "mode": "bilinear",
+        "padding_mode": "zeros",
+        "plugin_namespace": "",
+        "plugin_version": "2",
+        "width": 64
+      }
+    }
+  ],
+  "required_custom_ops": [
+    "BEVPoolDynamicTRT",
+    "BEVWarpDynamicTRT",
+    "Inverse3x3TRT",
+    "SE3InverseTRT"
+  ],
+  "missing_required_custom_ops": [],
+  "dynamic_shape_errors": [],
+  "forbidden": [],
+  "passed": true
+}

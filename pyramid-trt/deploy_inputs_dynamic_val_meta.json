@@ -1,0 +1,1282 @@
+[
+  {
+    "frame_id": 0,
+    "source_index": 0,
+    "record_len": [
+      1
+    ],
+    "num_agents": 1,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000000.npz",
+    "sample_idx": 0
+  },
+  {
+    "frame_id": 1,
+    "source_index": 1,
+    "record_len": [
+      1
+    ],
+    "num_agents": 1,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000001.npz",
+    "sample_idx": 1
+  },
+  {
+    "frame_id": 2,
+    "source_index": 2,
+    "record_len": [
+      1
+    ],
+    "num_agents": 1,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000002.npz",
+    "sample_idx": 2
+  },
+  {
+    "frame_id": 3,
+    "source_index": 3,
+    "record_len": [
+      1
+    ],
+    "num_agents": 1,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000003.npz",
+    "sample_idx": 3
+  },
+  {
+    "frame_id": 4,
+    "source_index": 4,
+    "record_len": [
+      1
+    ],
+    "num_agents": 1,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000004.npz",
+    "sample_idx": 4
+  },
+  {
+    "frame_id": 5,
+    "source_index": 5,
+    "record_len": [
+      1
+    ],
+    "num_agents": 1,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000005.npz",
+    "sample_idx": 5
+  },
+  {
+    "frame_id": 6,
+    "source_index": 6,
+    "record_len": [
+      1
+    ],
+    "num_agents": 1,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000006.npz",
+    "sample_idx": 6
+  },
+  {
+    "frame_id": 7,
+    "source_index": 7,
+    "record_len": [
+      1
+    ],
+    "num_agents": 1,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000007.npz",
+    "sample_idx": 7
+  },
+  {
+    "frame_id": 8,
+    "source_index": 8,
+    "record_len": [
+      1
+    ],
+    "num_agents": 1,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000008.npz",
+    "sample_idx": 8
+  },
+  {
+    "frame_id": 9,
+    "source_index": 9,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000009.npz",
+    "sample_idx": 9
+  },
+  {
+    "frame_id": 10,
+    "source_index": 10,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000010.npz",
+    "sample_idx": 10
+  },
+  {
+    "frame_id": 11,
+    "source_index": 11,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000011.npz",
+    "sample_idx": 11
+  },
+  {
+    "frame_id": 12,
+    "source_index": 12,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000012.npz",
+    "sample_idx": 12
+  },
+  {
+    "frame_id": 13,
+    "source_index": 13,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000013.npz",
+    "sample_idx": 13
+  },
+  {
+    "frame_id": 14,
+    "source_index": 14,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000014.npz",
+    "sample_idx": 14
+  },
+  {
+    "frame_id": 15,
+    "source_index": 15,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000015.npz",
+    "sample_idx": 15
+  },
+  {
+    "frame_id": 16,
+    "source_index": 16,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000016.npz",
+    "sample_idx": 16
+  },
+  {
+    "frame_id": 17,
+    "source_index": 17,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000017.npz",
+    "sample_idx": 17
+  },
+  {
+    "frame_id": 18,
+    "source_index": 18,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000018.npz",
+    "sample_idx": 18
+  },
+  {
+    "frame_id": 19,
+    "source_index": 19,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000019.npz",
+    "sample_idx": 19
+  },
+  {
+    "frame_id": 20,
+    "source_index": 20,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000020.npz",
+    "sample_idx": 20
+  },
+  {
+    "frame_id": 21,
+    "source_index": 21,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000021.npz",
+    "sample_idx": 21
+  },
+  {
+    "frame_id": 22,
+    "source_index": 22,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000022.npz",
+    "sample_idx": 22
+  },
+  {
+    "frame_id": 23,
+    "source_index": 23,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000023.npz",
+    "sample_idx": 23
+  },
+  {
+    "frame_id": 24,
+    "source_index": 24,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000024.npz",
+    "sample_idx": 24
+  },
+  {
+    "frame_id": 25,
+    "source_index": 25,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000025.npz",
+    "sample_idx": 25
+  },
+  {
+    "frame_id": 26,
+    "source_index": 26,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000026.npz",
+    "sample_idx": 26
+  },
+  {
+    "frame_id": 27,
+    "source_index": 27,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000027.npz",
+    "sample_idx": 27
+  },
+  {
+    "frame_id": 28,
+    "source_index": 28,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000028.npz",
+    "sample_idx": 28
+  },
+  {
+    "frame_id": 29,
+    "source_index": 29,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000029.npz",
+    "sample_idx": 29
+  },
+  {
+    "frame_id": 30,
+    "source_index": 30,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000030.npz",
+    "sample_idx": 30
+  },
+  {
+    "frame_id": 31,
+    "source_index": 31,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000031.npz",
+    "sample_idx": 31
+  },
+  {
+    "frame_id": 32,
+    "source_index": 32,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000032.npz",
+    "sample_idx": 32
+  },
+  {
+    "frame_id": 33,
+    "source_index": 33,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000033.npz",
+    "sample_idx": 33
+  },
+  {
+    "frame_id": 34,
+    "source_index": 34,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000034.npz",
+    "sample_idx": 34
+  },
+  {
+    "frame_id": 35,
+    "source_index": 35,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000035.npz",
+    "sample_idx": 35
+  },
+  {
+    "frame_id": 36,
+    "source_index": 36,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000036.npz",
+    "sample_idx": 36
+  },
+  {
+    "frame_id": 37,
+    "source_index": 37,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000037.npz",
+    "sample_idx": 37
+  },
+  {
+    "frame_id": 38,
+    "source_index": 38,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000038.npz",
+    "sample_idx": 38
+  },
+  {
+    "frame_id": 39,
+    "source_index": 39,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000039.npz",
+    "sample_idx": 39
+  },
+  {
+    "frame_id": 40,
+    "source_index": 40,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000040.npz",
+    "sample_idx": 40
+  },
+  {
+    "frame_id": 41,
+    "source_index": 41,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000041.npz",
+    "sample_idx": 41
+  },
+  {
+    "frame_id": 42,
+    "source_index": 42,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000042.npz",
+    "sample_idx": 42
+  },
+  {
+    "frame_id": 43,
+    "source_index": 43,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000043.npz",
+    "sample_idx": 43
+  },
+  {
+    "frame_id": 44,
+    "source_index": 44,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000044.npz",
+    "sample_idx": 44
+  },
+  {
+    "frame_id": 45,
+    "source_index": 45,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000045.npz",
+    "sample_idx": 45
+  },
+  {
+    "frame_id": 46,
+    "source_index": 46,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000046.npz",
+    "sample_idx": 46
+  },
+  {
+    "frame_id": 47,
+    "source_index": 47,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000047.npz",
+    "sample_idx": 47
+  },
+  {
+    "frame_id": 48,
+    "source_index": 48,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000048.npz",
+    "sample_idx": 48
+  },
+  {
+    "frame_id": 49,
+    "source_index": 49,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000049.npz",
+    "sample_idx": 49
+  },
+  {
+    "frame_id": 50,
+    "source_index": 50,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000050.npz",
+    "sample_idx": 50
+  },
+  {
+    "frame_id": 51,
+    "source_index": 51,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000051.npz",
+    "sample_idx": 51
+  },
+  {
+    "frame_id": 52,
+    "source_index": 52,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000052.npz",
+    "sample_idx": 52
+  },
+  {
+    "frame_id": 53,
+    "source_index": 53,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000053.npz",
+    "sample_idx": 53
+  },
+  {
+    "frame_id": 54,
+    "source_index": 54,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000054.npz",
+    "sample_idx": 54
+  },
+  {
+    "frame_id": 55,
+    "source_index": 55,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000055.npz",
+    "sample_idx": 55
+  },
+  {
+    "frame_id": 56,
+    "source_index": 56,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000056.npz",
+    "sample_idx": 56
+  },
+  {
+    "frame_id": 57,
+    "source_index": 57,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000057.npz",
+    "sample_idx": 57
+  },
+  {
+    "frame_id": 58,
+    "source_index": 58,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000058.npz",
+    "sample_idx": 58
+  },
+  {
+    "frame_id": 59,
+    "source_index": 59,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000059.npz",
+    "sample_idx": 59
+  },
+  {
+    "frame_id": 60,
+    "source_index": 60,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000060.npz",
+    "sample_idx": 60
+  },
+  {
+    "frame_id": 61,
+    "source_index": 61,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000061.npz",
+    "sample_idx": 61
+  },
+  {
+    "frame_id": 62,
+    "source_index": 62,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000062.npz",
+    "sample_idx": 62
+  },
+  {
+    "frame_id": 63,
+    "source_index": 63,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000063.npz",
+    "sample_idx": 63
+  },
+  {
+    "frame_id": 64,
+    "source_index": 64,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000064.npz",
+    "sample_idx": 64
+  },
+  {
+    "frame_id": 65,
+    "source_index": 65,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000065.npz",
+    "sample_idx": 65
+  },
+  {
+    "frame_id": 66,
+    "source_index": 66,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000066.npz",
+    "sample_idx": 66
+  },
+  {
+    "frame_id": 67,
+    "source_index": 67,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000067.npz",
+    "sample_idx": 67
+  },
+  {
+    "frame_id": 68,
+    "source_index": 68,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000068.npz",
+    "sample_idx": 68
+  },
+  {
+    "frame_id": 69,
+    "source_index": 69,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000069.npz",
+    "sample_idx": 69
+  },
+  {
+    "frame_id": 70,
+    "source_index": 70,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000070.npz",
+    "sample_idx": 70
+  },
+  {
+    "frame_id": 71,
+    "source_index": 71,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000071.npz",
+    "sample_idx": 71
+  },
+  {
+    "frame_id": 72,
+    "source_index": 72,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000072.npz",
+    "sample_idx": 72
+  },
+  {
+    "frame_id": 73,
+    "source_index": 73,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000073.npz",
+    "sample_idx": 73
+  },
+  {
+    "frame_id": 74,
+    "source_index": 74,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000074.npz",
+    "sample_idx": 74
+  },
+  {
+    "frame_id": 75,
+    "source_index": 75,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000075.npz",
+    "sample_idx": 75
+  },
+  {
+    "frame_id": 76,
+    "source_index": 76,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000076.npz",
+    "sample_idx": 76
+  },
+  {
+    "frame_id": 77,
+    "source_index": 77,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000077.npz",
+    "sample_idx": 77
+  },
+  {
+    "frame_id": 78,
+    "source_index": 78,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000078.npz",
+    "sample_idx": 78
+  },
+  {
+    "frame_id": 79,
+    "source_index": 79,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000079.npz",
+    "sample_idx": 79
+  },
+  {
+    "frame_id": 80,
+    "source_index": 80,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000080.npz",
+    "sample_idx": 80
+  },
+  {
+    "frame_id": 81,
+    "source_index": 81,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000081.npz",
+    "sample_idx": 81
+  },
+  {
+    "frame_id": 82,
+    "source_index": 82,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000082.npz",
+    "sample_idx": 82
+  },
+  {
+    "frame_id": 83,
+    "source_index": 83,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000083.npz",
+    "sample_idx": 83
+  },
+  {
+    "frame_id": 84,
+    "source_index": 84,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000084.npz",
+    "sample_idx": 84
+  },
+  {
+    "frame_id": 85,
+    "source_index": 85,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000085.npz",
+    "sample_idx": 85
+  },
+  {
+    "frame_id": 86,
+    "source_index": 86,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000086.npz",
+    "sample_idx": 86
+  },
+  {
+    "frame_id": 87,
+    "source_index": 87,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000087.npz",
+    "sample_idx": 87
+  },
+  {
+    "frame_id": 88,
+    "source_index": 88,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000088.npz",
+    "sample_idx": 88
+  },
+  {
+    "frame_id": 89,
+    "source_index": 89,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000089.npz",
+    "sample_idx": 89
+  },
+  {
+    "frame_id": 90,
+    "source_index": 90,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000090.npz",
+    "sample_idx": 90
+  },
+  {
+    "frame_id": 91,
+    "source_index": 91,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000091.npz",
+    "sample_idx": 91
+  },
+  {
+    "frame_id": 92,
+    "source_index": 92,
+    "record_len": [
+      1
+    ],
+    "num_agents": 1,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000092.npz",
+    "sample_idx": 92
+  },
+  {
+    "frame_id": 93,
+    "source_index": 93,
+    "record_len": [
+      1
+    ],
+    "num_agents": 1,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000093.npz",
+    "sample_idx": 93
+  },
+  {
+    "frame_id": 94,
+    "source_index": 94,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000094.npz",
+    "sample_idx": 94
+  },
+  {
+    "frame_id": 95,
+    "source_index": 95,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000095.npz",
+    "sample_idx": 95
+  },
+  {
+    "frame_id": 96,
+    "source_index": 96,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000096.npz",
+    "sample_idx": 96
+  },
+  {
+    "frame_id": 97,
+    "source_index": 97,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000097.npz",
+    "sample_idx": 97
+  },
+  {
+    "frame_id": 98,
+    "source_index": 98,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000098.npz",
+    "sample_idx": 98
+  },
+  {
+    "frame_id": 99,
+    "source_index": 99,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000099.npz",
+    "sample_idx": 99
+  },
+  {
+    "frame_id": 100,
+    "source_index": 100,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000100.npz",
+    "sample_idx": 100
+  },
+  {
+    "frame_id": 101,
+    "source_index": 101,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000101.npz",
+    "sample_idx": 101
+  },
+  {
+    "frame_id": 102,
+    "source_index": 102,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000102.npz",
+    "sample_idx": 102
+  },
+  {
+    "frame_id": 103,
+    "source_index": 103,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000103.npz",
+    "sample_idx": 103
+  },
+  {
+    "frame_id": 104,
+    "source_index": 104,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000104.npz",
+    "sample_idx": 104
+  },
+  {
+    "frame_id": 105,
+    "source_index": 105,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000105.npz",
+    "sample_idx": 105
+  },
+  {
+    "frame_id": 106,
+    "source_index": 106,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000106.npz",
+    "sample_idx": 106
+  },
+  {
+    "frame_id": 107,
+    "source_index": 107,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000107.npz",
+    "sample_idx": 107
+  },
+  {
+    "frame_id": 108,
+    "source_index": 108,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000108.npz",
+    "sample_idx": 108
+  },
+  {
+    "frame_id": 109,
+    "source_index": 109,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000109.npz",
+    "sample_idx": 109
+  },
+  {
+    "frame_id": 110,
+    "source_index": 110,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000110.npz",
+    "sample_idx": 110
+  },
+  {
+    "frame_id": 111,
+    "source_index": 111,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000111.npz",
+    "sample_idx": 111
+  },
+  {
+    "frame_id": 112,
+    "source_index": 112,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000112.npz",
+    "sample_idx": 112
+  },
+  {
+    "frame_id": 113,
+    "source_index": 113,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000113.npz",
+    "sample_idx": 113
+  },
+  {
+    "frame_id": 114,
+    "source_index": 114,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000114.npz",
+    "sample_idx": 114
+  },
+  {
+    "frame_id": 115,
+    "source_index": 115,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000115.npz",
+    "sample_idx": 115
+  },
+  {
+    "frame_id": 116,
+    "source_index": 116,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000116.npz",
+    "sample_idx": 116
+  },
+  {
+    "frame_id": 117,
+    "source_index": 117,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000117.npz",
+    "sample_idx": 117
+  },
+  {
+    "frame_id": 118,
+    "source_index": 118,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000118.npz",
+    "sample_idx": 118
+  },
+  {
+    "frame_id": 119,
+    "source_index": 119,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000119.npz",
+    "sample_idx": 119
+  },
+  {
+    "frame_id": 120,
+    "source_index": 120,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000120.npz",
+    "sample_idx": 120
+  },
+  {
+    "frame_id": 121,
+    "source_index": 121,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000121.npz",
+    "sample_idx": 121
+  },
+  {
+    "frame_id": 122,
+    "source_index": 122,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000122.npz",
+    "sample_idx": 122
+  },
+  {
+    "frame_id": 123,
+    "source_index": 123,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000123.npz",
+    "sample_idx": 123
+  },
+  {
+    "frame_id": 124,
+    "source_index": 124,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000124.npz",
+    "sample_idx": 124
+  },
+  {
+    "frame_id": 125,
+    "source_index": 125,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000125.npz",
+    "sample_idx": 125
+  },
+  {
+    "frame_id": 126,
+    "source_index": 126,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000126.npz",
+    "sample_idx": 126
+  },
+  {
+    "frame_id": 127,
+    "source_index": 127,
+    "record_len": [
+      2
+    ],
+    "num_agents": 2,
+    "npz_path": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/deploy_inputs_dynamic_val/frame_000127.npz",
+    "sample_idx": 127
+  }
+]

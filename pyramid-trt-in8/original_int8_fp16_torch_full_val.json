@@ -1,0 +1,247 @@
+{
+  "config": "/home/lixingfeng/UniAD_examine/HEAL/ckpts/camera/pyramid/backup_pth/config.yaml",
+  "checkpoint": "/home/lixingfeng/UniAD_examine/HEAL/ckpts/camera/pyramid/backup_pth/net_epoch_bestval_at21.pth",
+  "engine": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt-in8/outputs/archive/legacy_root_files_20260531_092142/original_heal_dynamic_plugin_int8.engine",
+  "fp16_engine": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt/original_heal_dynamic_plugin_fp16.engine",
+  "plugins": [
+    "plugins/heal_dynamic_trt_plugins/build/libheal_dynamic_trt_plugins.so"
+  ],
+  "split": "val",
+  "num_frames": 1248,
+  "require_num_agents": 0,
+  "agent_counts": {
+    "1": 131,
+    "2": 1117
+  },
+  "gpu": 0,
+  "warmup": 50,
+  "repeat": 1,
+  "ap_thresholds": [
+    0.03,
+    0.3,
+    0.5,
+    0.7
+  ],
+  "nms_backend": {
+    "backend": "pcdet_iou3d_nms_cuda",
+    "available": true,
+    "module": "/home/lixingfeng/UniAD_examine/HEAL/opencood/pcdet_utils/iou3d_nms/iou3d_nms_cuda.cpython-310-x86_64-linux-gnu.so",
+    "errors": {}
+  },
+  "compare_raw_outputs": false,
+  "results": [
+    {
+      "name": "trt_original_int8",
+      "num_frames": 1248,
+      "AP": {
+        "AP@0.03": 0.2989869446273284,
+        "AP@0.30": 0.18874990896329014,
+        "AP@0.50": 0.08213533623668724,
+        "AP@0.70": 0.009598953198819074
+      },
+      "timings": {
+        "input_npz_prepare": {
+          "mean_ms": 0.5274314928847628,
+          "median_ms": 0.5254950374364853,
+          "p90_ms": 0.5773555487394332,
+          "p99_ms": 1.2639006972312925,
+          "min_ms": 0.23831799626350403,
+          "max_ms": 2.1658018231391907,
+          "fps": 1895.9808306677803
+        },
+        "engine_infer": {
+          "mean_ms": 5.734694296159805,
+          "median_ms": 4.505103826522827,
+          "p90_ms": 4.553184175491333,
+          "p99_ms": 104.22082801818847,
+          "min_ms": 2.947391986846924,
+          "max_ms": 107.7391357421875,
+          "fps": 174.3772114704776
+        },
+        "host_h2d_execute_d2h": {
+          "mean_ms": 7.5273319798259015,
+          "median_ms": 6.289321929216385,
+          "p90_ms": 6.514032930135727,
+          "p99_ms": 105.95650125294922,
+          "min_ms": 4.275407642126083,
+          "max_ms": 109.50668156147003,
+          "fps": 132.8491957947534
+        },
+        "postprocess": {
+          "mean_ms": 3.04036154352033,
+          "median_ms": 2.9855798929929733,
+          "p90_ms": 3.48125658929348,
+          "p99_ms": 4.04239796102047,
+          "min_ms": 0.9406581521034241,
+          "max_ms": 99.50363636016846,
+          "fps": 328.9082517607871
+        },
+        "engine_plus_postprocess": {
+          "mean_ms": 8.775055839680135,
+          "median_ms": 7.4366603046655655,
+          "p90_ms": 8.021102425456046,
+          "p99_ms": 107.70970320016146,
+          "min_ms": 3.9042420983314514,
+          "max_ms": 111.50920775532722,
+          "fps": 113.95938877996377
+        },
+        "wall_total_no_dataloader": {
+          "mean_ms": 26.864698368650025,
+          "median_ms": 23.13246577978134,
+          "p90_ms": 42.705786973237984,
+          "p99_ms": 119.5304885879159,
+          "min_ms": 7.002677768468857,
+          "max_ms": 168.39269548654556,
+          "fps": 37.223570735004344
+        }
+      },
+      "pred_boxes": {
+        "mean_ms": 6.811698717948718,
+        "median_ms": 6.0,
+        "p90_ms": 13.0,
+        "p99_ms": 18.529999999999973,
+        "min_ms": 0.0,
+        "max_ms": 24.0,
+        "fps": 146.80625808728385
+      }
+    },
+    {
+      "name": "trt_original_fp16",
+      "num_frames": 1248,
+      "AP": {
+        "AP@0.03": 0.5666358015051115,
+        "AP@0.30": 0.40225330868090564,
+        "AP@0.50": 0.22243930461524472,
+        "AP@0.70": 0.048349631167989314
+      },
+      "timings": {
+        "input_npz_prepare": {
+          "mean_ms": 0.0,
+          "median_ms": 0.0,
+          "p90_ms": 0.0,
+          "p99_ms": 0.0,
+          "min_ms": 0.0,
+          "max_ms": 0.0,
+          "fps": 0.0
+        },
+        "engine_infer": {
+          "mean_ms": 6.013770438730717,
+          "median_ms": 4.968496084213257,
+          "p90_ms": 4.998217630386352,
+          "p99_ms": 92.10651512145995,
+          "min_ms": 3.292639970779419,
+          "max_ms": 96.07977294921875,
+          "fps": 166.28503036292534
+        },
+        "host_h2d_execute_d2h": {
+          "mean_ms": 7.650755695067346,
+          "median_ms": 6.567966192960739,
+          "p90_ms": 6.808562949299812,
+          "p99_ms": 94.0099935606122,
+          "min_ms": 4.593160003423691,
+          "max_ms": 98.0353020131588,
+          "fps": 130.70604262592357
+        },
+        "postprocess": {
+          "mean_ms": 3.205046033821045,
+          "median_ms": 3.187531605362892,
+          "p90_ms": 3.580249100923538,
+          "p99_ms": 4.240295477211473,
+          "min_ms": 1.1713244020938873,
+          "max_ms": 4.857320338487625,
+          "fps": 312.00799908880043
+        },
+        "engine_plus_postprocess": {
+          "mean_ms": 9.218816472551762,
+          "median_ms": 8.12799246609211,
+          "p90_ms": 8.565254628658295,
+          "p99_ms": 95.89342712312936,
+          "min_ms": 5.655876606702805,
+          "max_ms": 100.17489516735077,
+          "fps": 108.4737941120115
+        },
+        "wall_total_no_dataloader": {
+          "mean_ms": 37.026177858933806,
+          "median_ms": 32.673195004463196,
+          "p90_ms": 63.42179290950297,
+          "p99_ms": 108.9453365281224,
+          "min_ms": 8.425034582614899,
+          "max_ms": 179.4893443584442,
+          "fps": 27.007918662571768
+        }
+      },
+      "pred_boxes": {
+        "mean_ms": 14.006410256410257,
+        "median_ms": 14.0,
+        "p90_ms": 24.0,
+        "p99_ms": 29.0,
+        "min_ms": 0.0,
+        "max_ms": 37.0,
+        "fps": 71.39588100686498
+      }
+    },
+    {
+      "name": "torch_original_int8_script",
+      "num_frames": 1248,
+      "AP": {
+        "AP@0.03": 0.5647781786956236,
+        "AP@0.30": 0.3996646149968885,
+        "AP@0.50": 0.22168475687645164,
+        "AP@0.70": 0.04846780232127902
+      },
+      "timings": {
+        "infer": {
+          "mean_ms": 14.735611442572031,
+          "median_ms": 14.823472023010254,
+          "p90_ms": 15.376585674285888,
+          "p99_ms": 16.596037464141844,
+          "min_ms": 11.589728355407715,
+          "max_ms": 79.61228942871094,
+          "fps": 67.86281002978555
+        },
+        "postprocess": {
+          "mean_ms": 3.062236197412205,
+          "median_ms": 3.078445792198181,
+          "p90_ms": 3.2926250249147415,
+          "p99_ms": 4.001287780702114,
+          "min_ms": 1.1235252022743225,
+          "max_ms": 5.135834217071533,
+          "fps": 326.5587418909968
+        },
+        "infer_plus_postprocess": {
+          "mean_ms": 17.797847639984237,
+          "median_ms": 17.89748202264309,
+          "p90_ms": 18.632343739271164,
+          "p99_ms": 20.01510015964508,
+          "min_ms": 14.352947056293488,
+          "max_ms": 82.96213006973267,
+          "fps": 56.18656931040486
+        },
+        "wall_total_no_dataloader": {
+          "mean_ms": 43.53779125122879,
+          "median_ms": 39.59737345576286,
+          "p90_ms": 69.49879750609398,
+          "p99_ms": 98.95999692380423,
+          "min_ms": 15.239279717206955,
+          "max_ms": 131.48964568972588,
+          "fps": 22.968551487365048
+        }
+      },
+      "pred_boxes": {
+        "mean_ms": 13.951121794871796,
+        "median_ms": 13.0,
+        "p90_ms": 24.0,
+        "p99_ms": 29.0,
+        "min_ms": 0.0,
+        "max_ms": 37.0,
+        "fps": 71.67882373212336
+      }
+    }
+  ],
+  "run_dir": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt-in8",
+  "output_files": {
+    "trt_original_int8": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt-in8/trt_original_int8_metrics.json",
+    "trt_original_fp16": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt-in8/trt_original_fp16_metrics.json",
+    "torch_original_int8_script": "/home/lixingfeng/UniAD_examine/HEAL/prune_model/pyramid-trt-in8/torch_original_int8_script_metrics.json"
+  }
+}

@@ -1,0 +1,1 @@
+  -L/home/lixingfeng/miniconda3/envs/modelopt/lib/stubs   -lcudadevrt -lcudart_static -lrt -lpthread -ldl 

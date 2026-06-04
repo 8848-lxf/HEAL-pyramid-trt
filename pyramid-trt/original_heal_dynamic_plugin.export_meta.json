@@ -1,0 +1,101 @@
+{
+  "config": "/home/lixingfeng/UniAD_examine/HEAL/ckpts/camera/pyramid/backup_pth/config.yaml",
+  "checkpoint": "/home/lixingfeng/UniAD_examine/HEAL/ckpts/camera/pyramid/backup_pth/net_epoch_bestval_at21.pth",
+  "onnx": "original_heal_dynamic_plugin.onnx",
+  "input_names": [
+    "imgs",
+    "rots",
+    "trans",
+    "intrins",
+    "post_rots",
+    "post_trans",
+    "pairwise_t_matrix"
+  ],
+  "output_names": [
+    "cls_preds",
+    "reg_preds",
+    "dir_preds",
+    "occ_single_0",
+    "occ_single_1",
+    "occ_single_2"
+  ],
+  "dynamic_axes": {
+    "imgs": {
+      "0": "num_agents"
+    },
+    "rots": {
+      "0": "num_agents"
+    },
+    "trans": {
+      "0": "num_agents"
+    },
+    "intrins": {
+      "0": "num_agents"
+    },
+    "post_rots": {
+      "0": "num_agents"
+    },
+    "post_trans": {
+      "0": "num_agents"
+    },
+    "pairwise_t_matrix": {
+      "1": "num_agents",
+      "2": "num_agents"
+    },
+    "occ_single_0": {
+      "0": "num_agents"
+    },
+    "occ_single_1": {
+      "0": "num_agents"
+    },
+    "occ_single_2": {
+      "0": "num_agents"
+    }
+  },
+  "example_npz": "deploy_inputs_dynamic_val/frame_000000.npz",
+  "resolved_example_npz": "deploy_inputs_dynamic_val/frame_000009.npz",
+  "opset": 17,
+  "fixed_image_size": [
+    288,
+    512
+  ],
+  "agent_profile": {
+    "min": 1,
+    "opt": 2,
+    "max": 2
+  },
+  "modality": "m2",
+  "crop_params": {
+    "m2": {
+      "src_h": 128,
+      "src_w": 256,
+      "target_h": 128,
+      "target_w": 256
+    }
+  },
+  "patched_lss_modules": [
+    "encoder_m2"
+  ],
+  "plugin_ops": {
+    "BEVWarpDynamicTRT": {
+      "version": "2",
+      "namespace": ""
+    },
+    "BEVPoolDynamicTRT": {
+      "version": "2",
+      "namespace": ""
+    },
+    "Inverse3x3TRT": {
+      "version": "2",
+      "namespace": ""
+    },
+    "SE3InverseTRT": {
+      "version": "2",
+      "namespace": ""
+    }
+  },
+  "plugin_export_domain": "com.heal.dynamic",
+  "plugin_domains_normalized_for_trt": true,
+  "do_constant_folding": true,
+  "note": "True dynamic-agent export: imgs first dimension and pairwise_t_matrix agent dimensions are dynamic N in [1,2]."
+}
